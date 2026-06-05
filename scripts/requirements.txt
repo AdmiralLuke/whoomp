@@ -1,0 +1,4 @@
+pyplot
+scipy
+h5py
+bleak
